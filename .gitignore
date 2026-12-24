@@ -1,0 +1,22 @@
+# Local files
+.DS_Store
+.AppleDouble
+._*
+*.log
+*.tmp
+*.bak
+*.aep 日志/
+*Auto-Save*/
+__pycache__/
+.env
+.env.*
+*.pem
+*.key
+本次构建/
+本次自检/
+Build/
+Records/
+
+# Large master files are distributed as versioned GitHub Release assets.
+/音画/正片/成片/CODEX_BAILI_v04_4K_ProRes422.mov
+/音画/待机/交付/portrait.mov

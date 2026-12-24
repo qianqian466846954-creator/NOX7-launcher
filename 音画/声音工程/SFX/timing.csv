@@ -1,0 +1,8 @@
+﻿clip,start_s,start_sample_48k,end_s_exclusive,origin
+01_scan.wav,0.49,23520,9.33,sfx-ticks-run.mp3
+02_logo_a.wav,3.04,145920,3.26,synthesis
+03_logo_b.wav,3.92,188160,4.43,synthesis
+04_processing.wav,10.58,507840,11.125,synthesis
+05_permission.wav,13.28,637440,14.0,synthesis
+06_welcome.wav,16.6,796800,16.8,synthesis
+07_welcome_follow.wav,17.03,817440,17.76,synthesis

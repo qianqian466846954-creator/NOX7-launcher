@@ -1,0 +1,9 @@
+﻿key,line,in_s,limit_s,in_sample,limit_sample_excl,take,dry_s,FX_gain_dB
+01,Access permission required,1.0,2.98,48000,143040,B,1.968,-2.164
+02,ID confirmed,4.87,6.12,233760,293760,NOX-1,,0
+03,Nox,6.61,7.7,317280,369600,NOX-1,,0
+04,Request received,8.29,9.51,397920,456480,A,1.205375,-2.368
+05,Start processing,10.6,11.92,508800,572160,A,1.304,-0.772
+06a,Permission,13.25,14.06,636000,674880,A,0.801625,-4.62
+06b,authorized,14.17,15.07,680160,723360,B,0.857,-0.219
+07,"Welcome home, Nox",16.55,19.0,794400,912000,NOX-2,,0

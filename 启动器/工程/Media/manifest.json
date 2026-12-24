@@ -1,0 +1,54 @@
+{
+  "fixture": false,
+  "intro": "intro.mp4",
+  "idle": "idle.mp4",
+  "once": [
+    "03_VO.wav",
+    "01_SFX.wav"
+  ],
+  "music": "Wait_121.wav",
+  "loopSpec": "loop.json",
+  "fps": 30,
+  "musicFrame": 485,
+  "gravity": "fit",
+  "wallOpacity": 0.17,
+  "clientID": "com.openai.codex",
+  "experimentalUnderlay": false,
+  "voiceWindows": [
+    [
+      48000,
+      143040
+    ],
+    [
+      233760,
+      293760
+    ],
+    [
+      317280,
+      369600
+    ],
+    [
+      397920,
+      456480
+    ],
+    [
+      508800,
+      572160
+    ],
+    [
+      636000,
+      723360
+    ],
+    [
+      794400,
+      912000
+    ]
+  ],
+  "frames": 750,
+  "idleFrames": 180,
+  "gain": 1.15,
+  "phase": 424000,
+  "beatPeriodSamples": 285619.875,
+  "epoch": 424000.0,
+  "idleFPS": 30.25
+}

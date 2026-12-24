@@ -1,0 +1,11 @@
+{
+  "sampleRate": 48000,
+  "enterFrame": 485,
+  "framerate": 30,
+  "timelineOffsetSamples": 776000,
+  "loopStartSample": 380826,
+  "loopEndSampleExclusive": 1904132,
+  "loopStart": 7.933875,
+  "loopEnd": 39.66941666666666,
+  "bpm": 121
+}

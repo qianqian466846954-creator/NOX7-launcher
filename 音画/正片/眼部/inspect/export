@@ -1,0 +1,16 @@
+#!/bin/sh
+# Run from the 眼部 folder. Outputs are written to a fresh temporary folder.
+set -eu
+work=$(mktemp -d)
+mkdir "$work/inspect" "$work/Lid" "$work/Lash"
+cp inspect/eye.png "$work/inspect/"
+swiftc -O inspect/encode.swift -o "$work/encode"
+swiftc -O inspect/read.swift -o "$work/read"
+clang++ -std=c++17 -O3 inspect/Motion.cpp -o "$work/play"
+(
+ cd "$work"
+ ./read
+ ./play $(seq 0 4 100) 50
+ ./encode Lid/*.raw Lash/*.raw inspect/p0.raw inspect/p100.raw inspect/p50.raw inspect/p96.raw inspect/p4.raw
+)
+printf 'New motion build in %s\n' "$work"

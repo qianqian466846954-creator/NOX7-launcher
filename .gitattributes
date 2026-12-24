@@ -1,0 +1,9 @@
+* text=auto
+*.aep binary
+*.png binary
+*.jpg binary
+*.JPG binary
+*.mov binary
+*.mp4 binary
+*.wav binary
+*.mp3 binary
