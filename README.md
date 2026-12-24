@@ -17,3 +17,7 @@ Unofficial, standalone macOS launch animation and desktop overlay inspired by th
 
 ## 发布说明
 这是与私人工作归档分离的公开候选。未包含私有核验日志、过往草稿、第三方参考录屏或原始参考音频。发布前请确认素材与品牌标志的再分发许可。两个 ProRes 母素材在 GitHub Release 中单独下载，下载后依照 AGENTS.md 放回正确的路径；校验见 Release-assets.sha256。
+
+## Attribution / 素材出处
+
+配音由 ElevenLabs（elevenlabs.io）生成，其他第三方出处及使用边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
