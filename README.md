@@ -12,6 +12,15 @@ Unofficial, standalone macOS launch animation and desktop overlay inspired by th
 
 下载 NOX7-v07-macOS.zip，解压后将两款 App 留在同一个长期存放目录。主程序可直接播放；只将「仅监听」助手加入系统登录项。程序为本地构建、ad-hoc 签名，未进行 Apple 公证；如 macOS 提示，请核验校验值与源码，按系统正常流程决定是否允许运行，不要关闭系统安全机制。
 
+### 常见问题：启动后没有反应，找不到透明度设置
+
+1. 确认使用 Apple Silicon Mac，系统为 macOS 14 或以上；下载后先核验 ZIP 的 SHA-256。
+2. 解压后通过 Finder 把两款 App 移动到同一个固定安装目录（例如「应用程序/NOX7」）。保持原文件名，不要直接在下载目录或压缩包内启动。
+3. 按 macOS 正常安全确认流程打开应用。直接打开「方舟启动器_v07.app」可测试主动播放；「方舟助手_仅监听_v07.app」仅拉起主程序的后台监听模式，随后自行退出，不会主动播放动画。
+4. 在活动监视器搜索“方舟”，确认「方舟启动器_v07」主进程正在运行；随后从屏幕顶部菜单栏「CODE X - BAILI」调整人物及代码不透明度。已开启的官方客户端不会补播；下次完整退出并手动启动官方客户端时才播放。
+
+若首次启动没有反应，可能是 macOS 的 App Translocation（路径随机化隔离）导致监听助手无法定位同目录主程序。请确认两款应用已通过 Finder 移至固定目录，再按系统正常安全确认流程启动。不要关闭 Gatekeeper、修改全局安全设置或移除隔离属性来绕过安全检查。详见 [Apple 官方软件分发说明](https://developer.apple.com/documentation/xcode/packaging-mac-software-for-distribution)。
+
 ## 构建和使用
 在「启动器/工程」运行 `bash build.sh "$HOME/Desktop/NOX7-build"`。目标目录必须尚不存在。构建生成主程序及仅监听助手。两者保持同目录；只需将助手添加为登录项。主程序可手动播放，官方客户端无须修改。
 
