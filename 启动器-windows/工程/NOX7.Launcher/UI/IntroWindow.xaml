@@ -1,0 +1,27 @@
+<Window x:Class="NOX7.Launcher.UI.IntroWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="True"
+        Background="#F0EBE3"
+        ShowInTaskbar="False"
+        Topmost="True"
+        KeyDown="OnKeyDown"
+        MouseLeftButtonDown="OnMouseDown">
+    <Grid>
+        <MediaElement x:Name="Film" LoadedBehavior="Manual" UnloadedBehavior="Manual" Stretch="Uniform"
+                      MediaEnded="Film_OnEnded" />
+        <MediaElement x:Name="IdleLoop" LoadedBehavior="Manual" UnloadedBehavior="Manual" Stretch="Uniform"
+                      Visibility="Collapsed" MediaEnded="Idle_OnEnded" />
+        <Border x:Name="EnterPanel" VerticalAlignment="Bottom" HorizontalAlignment="Center"
+                Margin="0,0,0,72" Padding="28,14" CornerRadius="6"
+                Background="#111" Opacity="0.92" Visibility="Collapsed"
+                Cursor="Hand" MouseLeftButtonDown="Enter_Click">
+            <TextBlock Text="ENTER" FontSize="22" FontWeight="SemiBold" Foreground="#F0EBE3"
+                       FontFamily="Segoe UI" />
+        </Border>
+        <TextBlock x:Name="StatusText" VerticalAlignment="Top" HorizontalAlignment="Center"
+                   Margin="0,24,0,0" Foreground="#333" FontSize="14" Text="" />
+    </Grid>
+</Window>

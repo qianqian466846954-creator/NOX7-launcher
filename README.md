@@ -4,6 +4,7 @@ Unofficial, standalone macOS launch animation and desktop overlay inspired by th
 
 ## 内容 / Contents
 - [启动器](启动器/README.md)：Swift 源码、媒体、构建与测试脚本。支持 Apple Silicon / macOS 14+。
+- [启动器-windows](启动器-windows/README.md)：Windows 10/11 **ChatGPT 注入版**（独立叠加层，WPF + .NET 8），媒体与 macOS 共用 `启动器/工程/Media`。
 - [音画工程](音画/README.md)：可编辑 After Effects 正片与待机工程、分层素材、正式音轨及导出工具。NOX7 为保留的创作标识。
 
 ## 下载 / Download

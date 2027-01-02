@@ -1,0 +1,10 @@
+{
+  "processNames": ["ChatGPT", "Codex"],
+  "launchCandidates": [
+    "%LOCALAPPDATA%\\Programs\\ChatGPT\\ChatGPT.exe",
+    "%LOCALAPPDATA%\\Programs\\OpenAI\\ChatGPT\\ChatGPT.exe",
+    "%LOCALAPPDATA%\\OpenAI\\ChatGPT\\ChatGPT.exe"
+  ],
+  "mainWindowMinWidth": 650,
+  "mainWindowMinHeight": 475
+}
