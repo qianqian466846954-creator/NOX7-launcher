@@ -1,6 +1,6 @@
 # NOX7 launcher — GPT handoff and installation
 
-This is a standalone macOS Apple Silicon launcher/overlay and editable After Effects project, not a modification of the official ChatGPT application. It is not a Windows installer.
+This is a standalone macOS Apple Silicon launcher/overlay and editable After Effects project, not a modification of the official ChatGPT application. A separate **Windows injection-style overlay** (external WPF host, no binary patching of ChatGPT) lives under `启动器-windows/`; see that README for build and runtime requirements.
 
 ## Install the prebuilt application (recommended)
 1. Open this repository's Releases and download `NOX7-v07-macOS.zip` plus `SHA256SUMS.txt`. Verify the ZIP SHA-256 against the manifest (also versioned in `Release-assets.sha256`).

@@ -1,0 +1,24 @@
+name: Windows launcher
+
+on:
+  pull_request:
+    paths:
+      - "启动器-windows/**"
+      - "启动器/工程/Media/**"
+      - ".github/workflows/windows-launcher.yml"
+  push:
+    branches: [main]
+    paths:
+      - "启动器-windows/**"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - name: Build
+        working-directory: 启动器-windows/工程
+        run: dotnet build NOX7Launcher.sln -c Release
