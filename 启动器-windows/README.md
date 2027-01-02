@@ -48,4 +48,4 @@
 dotnet run --project NOX7.Launcher -- --watch
 ```
 
-需本机已安装 ChatGPT 且 `工程/Media` 已通过目录联接指向 `启动器/工程/Media`（仓库内已联接）。
+需本机已安装 ChatGPT。构建时 `NOX7.Launcher.csproj` 会从 `启动器/工程/Media` 复制素材，无需单独维护一份 Media。
